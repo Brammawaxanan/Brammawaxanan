@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 72" role="img"><title>Waxan · Colombo, Sri Lanka</title><style>
+text{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:no-preference){
+.orbit{animation:orbit 55s linear infinite;transform-origin:155px 169px}
+.shimmer{animation:shimmer 11s ease-in-out infinite}
+.wave text:nth-child(7n){animation:wave 8s ease-in-out infinite}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes shimmer{50%{opacity:.78}}
+@keyframes wave{50%{transform:translateY(.65px)}}
+}</style><defs>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0H32" fill="none" stroke="#213044" stroke-width=".65"/></pattern>
+<radialGradient id="halo"><stop stop-color="#223b53"/><stop offset="1" stop-color="#09111f"/></radialGradient>
+<linearGradient id="edge"><stop stop-color="#80e4ed"/><stop offset=".6" stop-color="#4979b6"/><stop offset="1" stop-color="#9a89dc"/></linearGradient>
+</defs><rect width="800" height="72" fill="#09111f"/><text x="26" y="44" font-family="monospace" font-size="24" fill="#7de2ed" >W / X</text><path d="M134 36H493l9-7 8 13 9-22 9 16h40" stroke="url(#edge)" fill="none"/><text x="598" y="42" font-family="monospace" font-size="17" fill="#9fb7cf" >COLOMBO  /  LK</text></svg>

@@ -1,253 +1,140 @@
-<!-- HERO BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Brammawaxanan%20Sivanantharajah&fontSize=38&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%2FML%20Engineer%20%7C%20Data%20Scientist%20%7C%20Frontend%20Developer&descAlignY=62&descSize=16"/>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/profile/hero-mobile.svg">
+  <img src="./assets/profile/hero.svg" width="100%" alt="Brammawaxanan Sivanantharajah (@waxan), AI/ML Engineer &amp; Data Scientist. Building Intelligent Systems. Transforming Data into Impact.">
+</picture>
 
-<!-- PROFILE VIEWS + SOCIAL BADGES -->
-<div align="center">
+[Selected work](#selected-work) · [Engineering practice](#engineering-practice) · [Experience](#experience) · [GitHub activity](#github-activity) · [Contact](#contact)
 
-[![Profile Views](https://komarev.com/ghpvc/?username=waxan&color=70a5fd&style=flat-square&label=Profile+Views)](https://github.com/waxan)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-waxan-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/waxan)
-[![Email](https://img.shields.io/badge/Email-sbwaxan%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sbwaxan@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-waxan-70a5fd?style=flat-square&logo=google-chrome&logoColor=white)](https://waxan.portfolio)
+# Brammawaxanan Sivanantharajah
 
-</div>
+I’m **Waxan**, an IT student specialising in Data Science at SLIIT in Sri Lanka. I work with Python, SQL and Excel on problems that start with imperfect records. In my Sri Lanka travel planner, a review is useful only if I can match it to the right place. In my Iris classifier, the question is whether four measurements are enough to tell three species apart.
 
-<br/>
+My route into machine learning started with construction project records. Maintaining those spreadsheets taught me to check the numbers behind a summary. Building interfaces later taught me to think about the person who has to use the result. I bring both habits to data analysis and ML engineering.
 
-<!-- TYPING ANIMATION -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=AI+%2F+ML+Engineer+%7C+Data+Scientist;Building+Intelligent+Systems+with+Python;Turning+Raw+Data+into+Real+Insights;Open+to+AI%2FML+%7C+Data+Analyst+%7C+Data+Engineer+Roles" alt="Typing SVG" />
-</div>
+**Career focus** · AI/ML engineering and data science, with interests in data engineering, analytics and software development. Based in Colombo and fluent in English and Tamil.
 
-<br/>
+<a name="selected-work"></a>
 
----
+<h2><img src="./assets/art/work.svg" width="560" alt="Selected work"></h2>
 
-## 🧠 About Me
+### WAXN AI · Personalised travel planning for Sri Lanka
 
-<img align="right" width="360" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+**Question.** How can reviews, places of interest, restaurants, activities and accommodation records become a usable itinerary when the source files describe locations differently?
 
-```python
-class BrammawaxananSivanantharajah:
+**Implementation.** The Python pipeline cleans the source tables, enriches coordinates and matches reviews to places. It keeps an audit of matches and exports unmatched locations for inspection. Feature-building and quality-filtering scripts prepare candidates for the recommender. The trip planner and route optimiser turn those candidates into itinerary files.
 
-    name        = "Brammawaxanan Sivanantharajah"
-    alias       = "Waxan"
-    location    = "Sri Lanka 🇱🇰"
-    degree      = "BSc IT (Data Science) — SLIIT"
+**Inside the repository.** Follow a place from the raw data to the enriched place table, then compare the recommendation candidates with the exported itinerary. The intermediate CSVs make it possible to inspect a questionable match before it affects the route. [Project](https://github.com/Brammawaxanan/waxn-ai) · [Pipeline code](https://github.com/Brammawaxanan/waxn-ai/tree/main/ml) · [Processed outputs](https://github.com/Brammawaxanan/waxn-ai/tree/main/data/processed)
 
-    stack = [
-        "Python", "Scikit-learn", "Pandas", "NumPy",
-        "React", "Tailwind CSS", "WordPress",
-        "Microsoft Excel", "SQL"
-    ]
+### Iris flower classification · CodeAlpha
 
-    currently_learning = [
-        "Deep Learning (TensorFlow / PyTorch)",
-        "Advanced SQL & Data Engineering",
-        "Cloud Platforms (AWS / GCP)",
-        "Data Visualisation (Power BI / Tableau)"
-    ]
+**Question.** Can sepal and petal length and width distinguish *setosa*, *versicolor* and *virginica*? The dataset contains 150 labelled flowers and four numerical features.
 
-    career_goal = "AI/ML Engineer → Data Scientist"
+**Experiment.** I checked for missing values, explored feature correlations and pair plots, split the data 80/20, scaled the measurements and trained a support vector machine with an RBF kernel. I evaluated precision, recall and F1 by species and visualised the confusion matrix.
 
-    fun_fact = "I speak English & Tamil fluently 🌐"
+**Result.** The saved notebook run classified all **30 of 30 held-out flowers** correctly, with test supports of 10 setosa, 9 versicolor and 11 virginica. That score describes this particular split. The repository includes the dataset, visual report and serialised model. [Notebook and outputs](https://github.com/Brammawaxanan/CodeAlpha_IrisClassification_DataScience/blob/main/CodeAlpha_IrisClassification.ipynb) · [Project report](https://github.com/Brammawaxanan/CodeAlpha_IrisClassification_DataScience/blob/main/Iris_SVM_Classification_Report.pdf)
 
-    def motto(self):
-        return "Data is the new oil — I'm the refinery. ⚗️"
-```
+### E-commerce analytics · Data warehouse and BI
 
-<br clear="right"/>
+**Question.** How do sales vary by product category, customer location and payment method? I worked with transactional data, configured dimensions and measures in an SSAS cube and used OLAP roll-up, drill-down, slice, dice and pivot operations. Interactive Power BI reports let a reader move from an overall sales figure to the categories behind it. [Portfolio project collection](https://brammawaxanan14.vercel.app/#projects)
 
----
+### Excel data dashboard · Mayoora Construction
 
-## 🛠️ Tech Stack & Tools
+**Reporting need.** Multiple construction projects needed consistent records and periodic summaries. I organised multi-year data in structured Excel sheets, used VLOOKUP and advanced formulas to reconcile entries, and built pivot tables and automated summary reports. The workbook supported three years of project reporting.
 
-**Languages**
+### Figma-to-React components · GAOTek
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**AI / ML & Data Science**
-
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat-square&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-
-**Frontend & Frameworks**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
-**Data & Productivity Tools**
-
-![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=power-bi&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <a href="https://github.com/waxan">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=waxan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
-  </a>
-  <a href="https://github.com/waxan">
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=waxan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
-  </a>
-</div>
-
-<br/>
-
-<!-- STREAK STATS -->
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=waxan&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10"/>
-</div>
-
-<br/>
-
-<!-- ACTIVITY GRAPH -->
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=waxan&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true"/>
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=waxan&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4"/>
-</div>
-
----
-
-## 💼 Work Experience
+**Delivery.** I translated Figma designs into responsive React components with Tailwind CSS, checked the layout across device sizes and used WordPress CMS for e-commerce product uploads and content publishing. The public Startup implementation includes navigation, pricing, forms and reusable page sections. [Startup project](https://github.com/Brammawaxanan/startup-3) · [Related implementation](https://github.com/Brammawaxanan/startup3_)
 
 <details>
-<summary><b>🏢 GAOTek — Frontend Developer Intern &nbsp;|&nbsp; Jul 2025 – Oct 2025 &nbsp;|&nbsp; Remote</b></summary>
+<summary><strong>More software and design projects</strong></summary>
 
-<br/>
-
-> ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-
-- 🎨 Converted Figma designs into fully responsive React components using Tailwind CSS, ensuring pixel-perfect UI across devices.
-- 🛒 Managed product uploads and content publishing via WordPress CMS for the company's e-commerce platform.
-- 🤝 Collaborated with cross-functional teams in a professional remote environment, practising agile workflows and code reviews.
-- 📈 Strengthened expertise in modern frontend development, UI/UX implementation, and professional project collaboration.
+| Project | Implementation |
+| --- | --- |
+| [CareNet](https://github.com/Brammawaxanan/final-carenet-website) | React, Spring Boot and MySQL platform for in-home care. Administrators can assign caregivers, track tasks, verify proof and review billing. |
+| [EduTrack](https://github.com/KabiththananParan/it3030-paf-2026-smart-campus) | Group smart-campus project. My contribution was the ticket module for student requests, status changes and resolution tracking. |
+| [Kid’s World](https://github.com/Brammawaxanan/Kids-World-Online-Store) | Java MVC clothing store with JSP, Servlets and MySQL, covering registration, browsing, carts, orders and administration. |
+| [Hire Hub](https://github.com/Brammawaxanan/online-job-portal) | PHP job portal for employers posting vacancies and candidates managing profiles and applications. |
+| SkyPass | Kotlin and XML Android flight-booking interface, from search and passenger details to boarding-pass confirmation. |
+| [Portfolio](https://github.com/Brammawaxanan/portfolio) · [Portfolio 2.0](https://github.com/Brammawaxanan/portfolio2.0) | An HTML portfolio and its React/Vite successor, with MongoDB-backed contact APIs. |
+| [Animated ASCII portrait](https://github.com/Brammawaxanan/animated-ASCII-portrait-main) | A JavaScript experiment in character-based portrait rendering. |
 
 </details>
 
-<details>
-<summary><b>🏗️ Mayoora Construction — Data Entry Operator &nbsp;|&nbsp; 2020 – 2023 &nbsp;|&nbsp; Sri Lanka</b></summary>
+<a name="engineering-practice"></a>
 
-<br/>
+<h2><img src="./assets/art/practice.svg" width="560" alt="Engineering practice"></h2>
 
-> ![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white)
+### Machine learning workflow
 
-- 📋 Managed and organised large volumes of company data using Microsoft Excel, maintaining records for multiple construction projects.
-- 🔢 Built and maintained structured spreadsheets, leveraging Excel functions (VLOOKUP, pivot tables) for efficient data documentation.
-- 📝 Prepared periodic project summaries and reports, ensuring zero data-accuracy issues across 3 years of records.
-- ✅ Demonstrated strong attention to detail and data integrity through consistent, error-free data entry practices.
+<img src="./assets/profile/workflow.svg" width="590" alt="Iris workflow. Ingest Iris.csv, inspect pair plots and correlations, split and scale features, train an RBF SVM, evaluate per-class metrics, then export the model.">
 
-</details>
+I use pair plots to see which measurements separate the classes, and a confusion matrix to see which species the classifier confuses. For recommendation work, I inspect a different failure point first — whether the review and the place refer to the same location.
 
-<details>
-<summary><b>🤖 CodeAlpha — ML Intern (Project-Based) &nbsp;|&nbsp; Jan 2023 – Jun 2023 &nbsp;|&nbsp; Remote</b></summary>
+### Technical skills
 
-<br/>
+| Practice | Tools and techniques |
+| --- | --- |
+| Machine learning | Python, Scikit-learn, SVM classification, feature engineering, scaling, train/test evaluation and confusion matrices |
+| Data science | Pandas, NumPy, Matplotlib, Seaborn, exploratory analysis and visual performance reporting |
+| Data engineering | SQL, MySQL, source cleaning, joins, quality checks and feature tables |
+| Business intelligence | Microsoft Excel, VLOOKUP, pivot tables, advanced formulas, Power BI, SSAS and OLAP |
+| Software development | Java, PHP, JavaScript, HTML5, CSS3, React, Tailwind CSS, WordPress and Figma |
+| Development tools | Git, GitHub, VS Code and Jupyter Notebook |
 
-> ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+<a name="experience"></a>
 
-- 🌸 Designed and trained an ML classification model for the Iris Flower dataset using Python, Scikit-learn, and SVM algorithm.
-- 📊 Performed end-to-end data preprocessing, feature engineering, and performance visualisation.
-- 🎯 Achieved high classification accuracy with clear visual reporting of model performance metrics.
-- 🧪 Gained hands-on experience in the full ML pipeline: data ingestion → model training → evaluation → visualisation.
+<h2><img src="./assets/art/trajectory.svg" width="560" alt="Career trajectory"></h2>
 
-</details>
+**Jul 2025 – Oct 2025 · GAOTek · Frontend Developer Intern · Remote**
 
----
+Delivered responsive components from Figma with React and Tailwind CSS. Managed WordPress product uploads and publishing for the e-commerce platform. Cross-functional work, agile workflows and code reviews developed my UI/UX implementation and remote collaboration skills.
 
-## 🚀 Featured Projects
+**Jan 2023 – Jun 2023 · CodeAlpha · ML Intern, project-based · Remote**
 
-<div align="center">
+Built the Iris classification pipeline in Python with Scikit-learn and Pandas. The project covered ingestion, preprocessing, feature engineering, model training, evaluation and visual reporting.
 
-| 🗂️ Project | 🛠️ Stack | ✨ Highlights |
-|:---|:---|:---|
-| [**🌸 Iris Flower Classification**](https://github.com/waxan) | Python · Scikit-learn · SVM · Pandas · Matplotlib | End-to-end ML pipeline; high-accuracy multi-class classifier; data preprocessing & visual performance reporting |
-| [**📐 Figma-to-React UI Components**](https://github.com/waxan) | React · Tailwind CSS · Figma · WordPress | Pixel-perfect responsive components from Figma designs; integrated with WordPress CMS for product management |
-| [**📊 Excel Data Dashboard**](https://github.com/waxan) | Microsoft Excel · Advanced Formulas · Pivot Tables | Structured data management system for a construction firm; multi-year records with automated summary reports |
+**2020 – 2023 · Mayoora Construction · Data Entry Operator · Sri Lanka**
 
-</div>
+Maintained large volumes of records across construction projects. Structured workbooks, lookup functions and pivot tables supported regular project summaries. Over those three years, I maintained the records with zero reported data-accuracy issues.
 
----
+### Education and credentials
 
-## 🎖️ Achievements & Certifications
+| Qualification | Institution and focus |
+| --- | --- |
+| BSc Information Technology, Data Science specialisation · 2023 – Present | Sri Lanka Institute of Information Technology (SLIIT), expected 2027. Programming, databases, analytical thinking, networks, web and systems design. |
+| Data Visualization with Advanced Excel | PwC Academy via Coursera. Practical training in charts, dashboards and advanced Excel analytics. |
+| Advanced Certificate in English · 2022 | GANZ Academy, six months. Fluency, pronunciation, communication and written expression. |
+| G.C.E. Advanced Level · 2017 – 2019 | R.K.M Sri Koneswara Hindu College. Information Technology, Physics and Chemistry. |
 
-<div align="center">
+My 2024 portfolio also records three self-assessed achievements in web design, full-stack development and design tools, including Figma, Canva, DaVinci Resolve and MockFlow.
 
-| 🏅 | Achievement | Details |
-|:---:|:---|:---|
-| 📜 | **Data Visualization with Advanced Excel** | PwC Academy via Coursera — hands-on training in charts, dashboards & advanced Excel analytics |
-| 🎓 | **BSc IT — Data Science Specialisation** | SLIIT, Sri Lanka · 2023 – Present · Strong foundation in programming, databases & analytical thinking |
-| 💼 | **Frontend Developer Intern** | GAOTek · React + Tailwind · Jul 2025 – Oct 2025 |
-| 🤖 | **ML Internship — CodeAlpha** | Iris Flower Classification · Python + Scikit-learn · Jan – Jun 2023 |
-| 🌐 | **Bilingual Communicator** | Fluent in English & Tamil — valuable for multilingual stakeholder coordination |
+### Research interests and learning roadmap
 
-</div>
+I’m interested in how review-to-place matching affects recommendations, how model performance changes across validation splits, and how to communicate uncertainty to someone using a dashboard. These questions guide my next steps.
 
----
+| Learning track | What I’m studying |
+| --- | --- |
+| Models and evaluation | Advanced algorithms, model tuning and MLOps. Neural networks, CNNs and RNNs with TensorFlow and PyTorch. |
+| Data systems | Advanced SQL, ETL pipelines, data warehousing and distributed processing with PySpark. |
+| Cloud and delivery | AWS S3 and Lambda, Google Cloud Platform (GCP) and BigQuery, FastAPI services and Streamlit applications. |
+| Visual analytics | Power BI, Tableau and Plotly for exploring results and communicating patterns. |
 
-## 🎓 Education
+## GitHub activity
 
-<div align="center">
+<img src="./assets/profile/activity.svg" width="590" alt="GitHub activity for Brammawaxanan. An 84-day contribution calendar and repository counts by primary language. The dated values are also available in the data snapshot below.">
 
-| 🏫 Degree | 🏛️ Institution | 📅 Year | 📌 Notes |
-|:---|:---|:---:|:---|
-| BSc Information Technology (Data Science) | Sri Lanka Institute of Information Technology (SLIIT) | 2023 – Present | Strong focus on programming, databases & analytical thinking |
+Each column covers seven days. Brighter cells indicate more contributions, with the brightest shade representing four or more. Language counts use each public repository’s primary language. GitHub Actions refreshes the calendar, repository count and stars daily. [Public repositories](https://github.com/Brammawaxanan?tab=repositories) · [Dated data snapshot](./data/activity.json) · [Refresh history](https://github.com/Brammawaxanan/Brammawaxanan/actions)
 
-</div>
+## Contact
 
----
+I’m open to **AI/ML Engineer, Data Analyst and Data Engineer** opportunities, remote or in Sri Lanka. My longer-term goal is a Data Scientist role where I can work from raw data through model evaluation and explain the results to the people using them.
 
-## 🌱 Currently Learning
+**Email** [sbwaxan@gmail.com](mailto:sbwaxan@gmail.com) · **Phone** [+94 761 764 440](tel:+94761764440)
 
-```
-🤖 Machine Learning       →  Advanced Algorithms, Model Tuning, MLOps
-🧠 Deep Learning          →  Neural Networks, CNNs, RNNs (TensorFlow / PyTorch)
-🗄️ Data Engineering       →  SQL, ETL Pipelines, Data Warehousing
-📊 Data Visualisation     →  Power BI, Tableau, Plotly
-☁️ Cloud Platforms        →  AWS (S3, Lambda), Google Cloud (BigQuery)
-🐍 Python Ecosystem       →  FastAPI, PySpark, Streamlit
-```
+**Professional links** [LinkedIn](https://linkedin.com/in/waxan) · [Portfolio](https://brammawaxanan14.vercel.app/) · [Original portfolio address (currently unreachable)](https://waxan.portfolio)
 
----
+**GitHub** [Project repositories](https://github.com/Brammawaxanan) · [@waxan](https://github.com/waxan)
 
-## 📬 Let's Connect
+*“Data is the new oil — I’m the refinery.”*
 
-<div align="center">
-
-| Platform | Link |
-|:---:|:---|
-| 💼 LinkedIn | [linkedin.com/in/waxan](https://linkedin.com/in/waxan) |
-| 📧 Email | [sbwaxan@gmail.com](mailto:sbwaxan@gmail.com) |
-| 🌐 Portfolio | [waxan portfolio](https://waxan.portfolio) |
-| 📱 Phone | +94 761 764 440 |
-
-<br/>
-
-*"Data is the new oil — I'm the refinery."*
-
-*Open to AI/ML Engineer · Data Analyst · Data Engineer roles — remote or Sri Lanka 🇱🇰*
-
-</div>
-
-<!-- FOOTER WAVE -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling"/>
+<img src="./assets/profile/footer.svg" width="100%" alt="Waxan · Colombo, Sri Lanka">

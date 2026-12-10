@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 179" role="img"><title>Iris pipeline from data ingestion to model export</title><style>
+text{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:no-preference){
+.orbit{animation:orbit 55s linear infinite;transform-origin:155px 169px}
+.shimmer{animation:shimmer 11s ease-in-out infinite}
+.wave text:nth-child(7n){animation:wave 8s ease-in-out infinite}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes shimmer{50%{opacity:.78}}
+@keyframes wave{50%{transform:translateY(.65px)}}
+}</style><defs>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0H32" fill="none" stroke="#213044" stroke-width=".65"/></pattern>
+<radialGradient id="halo"><stop stop-color="#223b53"/><stop offset="1" stop-color="#09111f"/></radialGradient>
+<linearGradient id="edge"><stop stop-color="#80e4ed"/><stop offset=".6" stop-color="#4979b6"/><stop offset="1" stop-color="#9a89dc"/></linearGradient>
+</defs><rect width="590" height="179" fill="#09111f"/><text x="30" y="46" font-family="Arial, sans-serif" font-size="23" fill="#e0edfa" >Ingest</text><text x="30" y="70" font-family="monospace" font-size="13" fill="#9fb7cf" >Iris.csv</text><text x="175" y="46" font-family="Arial, sans-serif" font-size="19" fill="#7de2ed" >→</text><text x="224" y="46" font-family="Arial, sans-serif" font-size="23" fill="#e0edfa" >Inspect</text><text x="224" y="70" font-family="monospace" font-size="13" fill="#9fb7cf" >Pairs &amp; correlations</text><text x="369" y="46" font-family="Arial, sans-serif" font-size="19" fill="#7de2ed" >→</text><text x="418" y="46" font-family="Arial, sans-serif" font-size="23" fill="#e0edfa" >Prepare</text><text x="418" y="70" font-family="monospace" font-size="13" fill="#9fb7cf" >Split &amp; scale</text><text x="30" y="133" font-family="Arial, sans-serif" font-size="23" fill="#e0edfa" >Train</text><text x="30" y="157" font-family="monospace" font-size="13" fill="#9fb7cf" >RBF-kernel SVM</text><text x="175" y="133" font-family="Arial, sans-serif" font-size="19" fill="#7de2ed" >→</text><text x="224" y="133" font-family="Arial, sans-serif" font-size="23" fill="#e0edfa" >Evaluate</text><text x="224" y="157" font-family="monospace" font-size="13" fill="#9fb7cf" >Class metrics</text><text x="369" y="133" font-family="Arial, sans-serif" font-size="19" fill="#7de2ed" >→</text><text x="418" y="133" font-family="Arial, sans-serif" font-size="23" fill="#e0edfa" >Export</text><text x="418" y="157" font-family="monospace" font-size="13" fill="#9fb7cf" >Saved model</text><path d="M552 57V85H15V116H23" fill="none" stroke="#577393" stroke-dasharray="3 4"/></svg>
