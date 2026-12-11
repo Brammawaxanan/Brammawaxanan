@@ -1,17 +1,17 @@
 {
   "owner": "Brammawaxanan",
-  "through": "2026-12-10",
-  "since": "2026-09-18",
+  "through": "2026-12-11",
+  "since": "2026-09-19",
   "public_repositories": 11,
   "stars": 0,
   "primary_languages": {
     "HTML": 3,
     "JavaScript": 2,
+    "Python": 2,
     "CSS": 1,
     "Java": 1,
     "Jupyter Notebook": 1,
-    "PHP": 1,
-    "Python": 1
+    "PHP": 1
   },
   "daily_contributions": [
     0,
